@@ -867,7 +867,7 @@
           <table><tr><td style="background:#000080;color:#fff"><b>伍記中學舊版 e校園（備份）</b> &nbsp; <span style="font-size:11px">轉域名前系統 · 只供查閱</span></td></tr>
           <tr><td style="background:#ece9d8;font-size:12px">目前身分：<strong id="legacyHomeUser">---</strong> &nbsp;|&nbsp;
             <button type="button" class="old-link" onclick="playClick(); navigateTo('oldPublic');">返回舊校網</button> |
-            <button type="button" class="old-link" onclick="playClick(); navigateTo('public');">返回新校網</button>
+            <button type="button" class="old-link" onclick="playClick(); navigateTo('public');">返回新校網</button> | <button type="button" style="background:#000080;color:#fff;font-weight:bold;padding:4px 10px" onclick="playClick(); goToAuth('new');">返回新內聯網 →</button>
           </td></tr></table>
           <div class="flex flex-col md:flex-row">
             <nav id="legacyMenuNav" class="md:w-40 shrink-0 p-2 flex md:flex-col gap-1 overflow-x-auto text-sm" style="background:#ece9d8"></nav>
@@ -922,7 +922,7 @@
             ENDINGS: 0/4
           </button>
           <span class="text-slate-400">
-            v0.0.5-alpha ｜ <button type="button" onclick="openUpdateLogOverlay()" class="underline hover:text-sky-300 cursor-pointer">更新日誌</button>
+            v0.0.6-alpha ｜ <button type="button" onclick="openUpdateLogOverlay()" class="underline hover:text-sky-300 cursor-pointer">更新日誌</button>
           </span>
         </div>
 
@@ -1177,6 +1177,22 @@
       <div id="galleryTrueEndingBanner" class="hidden rounded-lg border border-amber-400/60 bg-amber-950/50 p-3 text-xs text-amber-200">
         已達成 TRUE ENDING：前任校長備份與錨點
       </div>
+      <button id="btnTrueReport" type="button" onclick="document.getElementById('trueReportPanel').classList.toggle('hidden')" class="hidden w-full py-3 rounded-xl bg-gradient-to-r from-amber-500 to-red-600 text-white font-bold cursor-pointer">查看真結局內部調查書</button>
+      <div id="trueReportPanel" class="hidden rounded border border-red-900/60 bg-red-950/30 p-3.5 space-y-2 text-xs text-red-100">
+              <div class="rounded border border-red-900/60 bg-red-950/30 p-3.5 space-y-2 text-xs text-red-100">
+                <div class="font-bold text-red-300">附件二：異常實體報告（錨點核對後解封）</div>
+                <p><span class="text-red-400">實體編號：</span>NK-2627-WONG-00</p>
+                <p><span class="text-red-400">通稱：</span>「黃校長」</p>
+                <p><span class="text-red-400">分類：</span>蟻后型母體（同化節點）</p>
+                <p class="font-bold text-amber-300">一、實體鑑定與起源</p>
+                <p>「黃校長（編號 NK-2627-WONG-00）」並非伍記中學在職人員，校長室查無此人，亦無對應之人事或出席紀錄。歷次校長室決議均無人出席，文件卻自行生成、蓋印、生效。其核心為借「校長」名義運作之同化節點——成間學校，就係佢嘅巢。</p>
+                <p class="font-bold text-amber-300">二、名稱漂移與認知覆寫機制</p>
+                <p>母體毋須寄生個別宿主，靠名冊、通告與合規程序放大感染：先覆寫管理層（黃姓為至高節點，王姓為中層），再經姓氏統一向下滲透。姓黃、王者不必然已被同化，大姓僅為掩護與優先覆寫對象。能自行核對紀錄、察覺前後不一致者，覆寫成功率顯著偏低，周副校長期未被同化，原因在此。</p>
+                <p class="font-bold text-amber-300">三、目前收容情況（LIVE CONTAINMENT）</p>
+                <p>• 收容站點：校長室（查無此人，節點借校長名義運作）。</p>
+                <p>• 核心狀態：錨點已使用，合規率歸零；名冊最後一行，仍然係黃。</p>
+                <p>• 收容風險：中。保留原始名冊副本，由人手核對，唔好信任何一版名冊，包括呢一版。</p>
+              </div></div>
     </div>
   </div>
 
@@ -1196,7 +1212,7 @@
 
       <div class="rounded-lg border border-amber-400/70 bg-amber-950/35 p-3.5 space-y-2 text-xs">
         <div class="flex items-center justify-between gap-2">
-          <span class="font-bold text-amber-200">v0.0.5-alpha 23/12/2026</span>
+          <span class="font-bold text-amber-200">v0.0.6-alpha 23/12/2026</span>
           <span class="px-2 py-0.5 rounded bg-amber-400 text-slate-950 text-[10px] font-bold">最新版本</span>
         </div>
         <ul class="list-disc pl-4 space-y-1 text-amber-100/90">
@@ -1319,7 +1335,7 @@
         id: 'true',
         title: '前任校長備份與錨點',
         tag: '錨點核對',
-        desc: '錨點核對完成，原始核簽有效。合規率已歸零，名冊按存檔還原並封存。校長室查無此人——合規來源並非人員，係借校長之名運作嘅同化節點。但名冊最後一行，仍然係黃。完整經過已解封：去新內聯網文件櫃，開《內部調查報告》最底「附件二：異常實體報告」。'
+        desc: '錨點核對完成，原始核簽有效。合規率已歸零，名冊按存檔還原並封存。校長室查無此人——合規來源並非人員，係借校長之名運作嘅同化節點。但名冊最後一行，仍然係黃。完整經過已解封：開結局圖鑑查看真結局內部調查書。'
       }
     };
 
@@ -2153,7 +2169,7 @@
 
       if (trueBanner) {
         const baseCount = baseFour.filter(id=>unlocked.includes(id)).length;
-        if (unlocked.includes('true')) { trueBanner.classList.toggle('hidden', false); trueBanner.textContent = 'TRUE ENDING 已達成（普通結局 4/4）。完整經過：新內聯網文件櫃《內部調查報告》附件二。'; }
+        if (unlocked.includes('true')) { trueBanner.classList.toggle('hidden', false); trueBanner.textContent = 'TRUE ENDING 已達成（普通結局 4/4）。'; document.getElementById('btnTrueReport').classList.remove('hidden'); }
         else if (baseCount >= 4) { trueBanner.classList.toggle('hidden', false); trueBanner.textContent = '方向：普通結局 4/4 已齊，返去睇周sir最後一封訊息；指令碎片散落唔同舊檔案，拼齊先回覆。'; }
         else if (baseCount >= 3) { trueBanner.classList.toggle('hidden', false); trueBanner.textContent = '……名冊最後一行，仲未對完。集齊四個結局之後，或者仲有嘢未完。'; }
         else { trueBanner.classList.toggle('hidden', true); }
@@ -4217,21 +4233,7 @@
               </div>
               <p class="text-[11px] text-slate-400">附件備註：合規來源追溯至校長室單一節點，未能對應任何在職人員紀錄。姓黃、王者不必然已被同化；大姓僅為滲透掩護，優先被覆寫而已。調查員按語：結構近似蟻群，中心節點唔需要露面，靠程序擴散。</p>
               <p class="text-xs text-slate-400 pt-2 border-t border-slate-800/80">核閱：${hasEndingTrace('true') ? '王志強（助理校長）' : '王（黃）志強（助理校長）'}／周副校</p>
-              ${hasEndingTrace('true') ? `
-              <div class="rounded border border-red-900/60 bg-red-950/30 p-3.5 space-y-2 text-xs text-red-100">
-                <div class="font-bold text-red-300">附件二：異常實體報告（錨點核對後解封）</div>
-                <p><span class="text-red-400">實體編號：</span>NK-2627-WONG-00</p>
-                <p><span class="text-red-400">通稱：</span>「黃校長」</p>
-                <p><span class="text-red-400">分類：</span>蟻后型母體（同化節點）</p>
-                <p class="font-bold text-amber-300">一、實體鑑定與起源</p>
-                <p>「黃校長（編號 NK-2627-WONG-00）」並非伍記中學在職人員，校長室查無此人，亦無對應之人事或出席紀錄。歷次校長室決議均無人出席，文件卻自行生成、蓋印、生效。其核心為借「校長」名義運作之同化節點——成間學校，就係佢嘅巢。</p>
-                <p class="font-bold text-amber-300">二、名稱漂移與認知覆寫機制</p>
-                <p>母體毋須寄生個別宿主，靠名冊、通告與合規程序放大感染：先覆寫管理層（黃姓為至高節點，王姓為中層），再經姓氏統一向下滲透。姓黃、王者不必然已被同化，大姓僅為掩護與優先覆寫對象。能自行核對紀錄、察覺前後不一致者，覆寫成功率顯著偏低，周副校長期未被同化，原因在此。</p>
-                <p class="font-bold text-amber-300">三、目前收容情況（LIVE CONTAINMENT）</p>
-                <p>• 收容站點：校長室（查無此人，節點借校長名義運作）。</p>
-                <p>• 核心狀態：錨點已使用，合規率歸零；名冊最後一行，仍然係黃。</p>
-                <p>• 收容風險：中。保留原始名冊副本，由人手核對，唔好信任何一版名冊，包括呢一版。</p>
-              </div>` : ''}
+              
             </div>
           `;
           break;
