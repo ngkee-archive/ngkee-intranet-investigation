@@ -922,7 +922,7 @@
             ENDINGS: 0/4
           </button>
           <span class="text-slate-400">
-            v0.0.4-alpha ｜ <button type="button" onclick="openUpdateLogOverlay()" class="underline hover:text-sky-300 cursor-pointer">更新日誌</button>
+            v0.0.5-alpha ｜ <button type="button" onclick="openUpdateLogOverlay()" class="underline hover:text-sky-300 cursor-pointer">更新日誌</button>
           </span>
         </div>
 
@@ -1196,7 +1196,7 @@
 
       <div class="rounded-lg border border-amber-400/70 bg-amber-950/35 p-3.5 space-y-2 text-xs">
         <div class="flex items-center justify-between gap-2">
-          <span class="font-bold text-amber-200">v0.0.4-alpha 23/12/2026</span>
+          <span class="font-bold text-amber-200">v0.0.5-alpha 23/12/2026</span>
           <span class="px-2 py-0.5 rounded bg-amber-400 text-slate-950 text-[10px] font-bold">最新版本</span>
         </div>
         <ul class="list-disc pl-4 space-y-1 text-amber-100/90">
@@ -2143,7 +2143,7 @@
               <div>
                 <div class="text-sm font-bold ${isUnlocked ? 'text-white' : 'text-slate-400'}">${isUnlocked ? escapeHtml(def.title) : '？？？'}</div>
                 <div class="text-[11px] leading-snug mt-1 ${isUnlocked ? 'text-slate-300' : 'text-slate-500'}">
-                  ${isUnlocked ? escapeHtml(def.desc) : ({bad:'方向：同投訴渠道有關，試得多會留痕。',compliance:'方向：合規率夠高之後，經申請表格處理。',crash:'方向：需要王助校權限同舊終端。',balanced:'方向：需要周副校核簽同原始名冊。'}[id]||'尚未收集此結局。')}
+                  ${isUnlocked ? escapeHtml(def.desc) : '尚未收集此結局。'}
                 </div>
               </div>
             </div>
