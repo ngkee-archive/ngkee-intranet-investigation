@@ -226,7 +226,7 @@
       <p class="text-[11px] text-center text-slate-400">
         靜音後仍可隨時用上方 SFX 按鈕開關點擊音效。
       </p>
-      <p class="text-[11px] text-center text-slate-500">v0.0.3-alpha ｜ <button type="button" onclick="openUpdateLogOverlay()" class="underline hover:text-sky-300 cursor-pointer">更新日誌</button></p>
+      <p class="text-[11px] text-center text-slate-500">v0.0.4-alpha ｜ <button type="button" onclick="openUpdateLogOverlay()" class="underline hover:text-sky-300 cursor-pointer">更新日誌</button></p>
     </div>
   </div>
 
@@ -923,7 +923,7 @@
             ENDINGS: 0/4
           </button>
           <span class="text-slate-400">
-            v0.0.3-alpha ｜ <button type="button" onclick="openUpdateLogOverlay()" class="underline hover:text-sky-300 cursor-pointer">更新日誌</button>
+            v0.0.4-alpha ｜ <button type="button" onclick="openUpdateLogOverlay()" class="underline hover:text-sky-300 cursor-pointer">更新日誌</button>
           </span>
         </div>
 
@@ -938,7 +938,7 @@
           <button
             type="button"
             onclick="openClearAllModal()"
-            class="px-2.5 py-1.5 rounded-lg border border-red-700/70 bg-red-950/60 hover:bg-red-900/70 text-red-200 cursor-pointer"
+            class="px-2.5 py-1.5 rounded-lg border border-red-700/70 bg-red-950/60 hover:bg-red-900/70 text-red-200 cursor-pointer" style="margin-left:24px"
           >
             清除所有通關紀錄
           </button>
@@ -1180,20 +1180,31 @@
       </div>
       <button id="btnTrueReport" type="button" onclick="document.getElementById('trueReportPanel').classList.toggle('hidden')" class="hidden w-full py-3 rounded-xl bg-gradient-to-r from-amber-500 to-red-600 text-white font-bold cursor-pointer">查看真結局內部調查書</button>
       <div id="trueReportPanel" class="hidden rounded border border-red-900/60 bg-red-950/30 p-3.5 space-y-2 text-xs text-red-100">
-              <div class="rounded border border-red-900/60 bg-red-950/30 p-3.5 space-y-2 text-xs text-red-100">
                 <div class="font-bold text-red-300">附件二：異常實體報告（錨點核對後解封）</div>
-                <p><span class="text-red-400">實體編號：</span>NK-2627-WONG-00</p>
+                <p class="text-slate-400">FILE: SY6-002</p>
+                <p>西洋六院異常災害管理局（概念異常處） — 實體「黃校長 (SY6-002)」完整調查報告</p>
+                <div class="rounded border border-amber-400/60 bg-slate-950/70 p-3 space-y-1">
+                  <p><span class="text-red-400">危險程度：</span>認知覆寫</p>
+                  <p><span class="text-red-400">穩定性：</span>不穩定</p>
+                  <p><span class="text-red-400">實體數量：</span>1–∞（受感染情況而定）</p>
+                </div>
                 <p><span class="text-red-400">通稱：</span>「黃校長」</p>
-                <p><span class="text-red-400">分類：</span>蟻后型母體（同化節點）</p>
+                <p><span class="text-red-400">分類：</span>網絡病毒型同化節點（蟻后型）</p>
+                <p><span class="text-red-400">核准單位：</span>概念異常處</p>
                 <p class="font-bold text-amber-300">一、實體鑑定與起源</p>
-                <p>「黃校長（編號 NK-2627-WONG-00）」並非伍記中學在職人員，校長室查無此人，亦無對應之人事或出席紀錄。歷次校長室決議均無人出席，文件卻自行生成、蓋印、生效。其核心為借「校長」名義運作之同化節點——成間學校，就係佢嘅巢。</p>
+                <p>「黃校長（編號 SY6-002）」並非伍記中學在職人員，校長室查無此人，亦無對應之人事或出席紀錄。歷次校長室決議均無人出席，文件卻自行生成、蓋印、生效。</p>
+                <p>SY6-002並無固定實體，可視為同時寄生於電腦網絡與人際網絡之病毒。內聯網、名冊及通告系統為其檔案網絡；管理層、教職員及學生之間嘅權力關係，則為其人際網絡。「黃校長」並非本體，而係實體取得最高權限之後建立嘅管理員節點。成間學校，就係佢嘅巢。</p>
                 <p class="font-bold text-amber-300">二、名稱漂移與認知覆寫機制</p>
-                <p>母體毋須寄生個別宿主，靠名冊、通告與合規程序放大感染：先覆寫管理層（黃姓為至高節點，王姓為中層），再經姓氏統一向下滲透。姓黃、王者不必然已被同化，大姓僅為掩護與優先覆寫對象。能自行核對紀錄、察覺前後不一致者，覆寫成功率顯著偏低，周副校長期未被同化，原因在此。</p>
+                <p>感染先由高權限管理層開始，再經名冊、通告與合規程序向下擴散，最後覆寫學生記憶。所謂合規率，實際為感染進度。黃姓並非實體本姓，而係其標記節點嘅格式；姓黃、王者不必然已被同化，冇姓黃者亦可被改至姓黃，大姓僅為掩護與優先覆寫對象。</p>
+                <p>學生及教職員過往對「黃校長」外貌、聲音與出席活動之記憶，主要來自已受感染管理層之集體覆寫。管理層先相信校長存在，再經通告、會議紀錄與日常轉述，將同一形象投射至全校認知；校園監控及人事檔案之中，始終查無此人。能自行核對紀錄、察覺前後不一致者，覆寫成功率顯著偏低，周副校長期未被同化，原因在此。</p>
                 <p class="font-bold text-amber-300">三、目前收容情況（LIVE CONTAINMENT）</p>
-                <p>• 收容站點：校長室（查無此人，節點借校長名義運作）。</p>
-                <p>• 核心狀態：錨點已使用，合規率歸零；名冊最後一行，仍然係黃。</p>
-                <p>• 收容風險：中。保留原始名冊副本，由人手核對，唔好信任何一版名冊，包括呢一版。</p>
-              </div></div>
+                <p>• 錨點執行者：一名學生。該學生自行核對新舊系統紀錄，拼合散落於舊檔案之錨點指令，並回覆周副校長訊息完成核簽。異常災害管理局事後確認，該學生並非管理局人員，亦未受黃姓合規覆寫；其對事件之記憶完整保留，現列入長期監控名單，但不作接觸。</p>
+                <p>• 收容站點：校長室電腦（已離線隔離）。錨點使用後，SY6-002主要節點退回該裝置，合規率歸零；名冊最後一行仍保留黃姓殘留，視為未清除備份。</p>
+                <p>• 錨點限制：錨點並非殺毒，只可清除實體權限並將其壓回隔離裝置。電腦網絡與人際網絡只要有一邊仍然運作，實體即可經另一邊重新建立節點。</p>
+                <p>• 後續處置：西洋六院已安排新任黃校長到校履新，對外宣稱人事調動，避免學生察覺校長室長期查無此人。新任校長並不知悉異常災害管理局存在，其日常決議仍須由概念異常處監控。</p>
+                <p>• 監控指標：決議有否自行蓋印、名冊有否新增黃姓、管理層有否無故升遷。如文件再次出現無人出席卻自行生成及生效，即視為同化節點重新活躍。</p>
+                <p>• 收容風險：中。切勿開啟校長室電腦、接回內聯網或列印名冊。保留原始名冊副本，由人手核對，唔好信任何一版名冊，包括呢一版。</p>
+              </div>
     </div>
   </div>
 
@@ -1213,10 +1224,19 @@
 
       <div class="rounded-lg border border-amber-400/70 bg-amber-950/35 p-3.5 space-y-2 text-xs">
         <div class="flex items-center justify-between gap-2">
-          <span class="font-bold text-amber-200">v0.0.3-alpha 31/12/2026</span>
+          <span class="font-bold text-amber-200">v0.0.4-alpha 02/01/2027</span>
           <span class="px-2 py-0.5 rounded bg-amber-400 text-slate-950 text-[10px] font-bold">最新版本</span>
         </div>
         <ul class="list-disc pl-4 space-y-1 text-amber-100/90">
+          <li>統一世界觀設定。</li>
+          <li>優化結局圖鑑與版面。</li>
+        </ul>
+      </div>
+      <div class="rounded-lg border border-slate-700 bg-slate-950/60 p-3.5 space-y-2 text-xs">
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-bold text-slate-200">v0.0.3-alpha 31/12/2026</span>
+        </div>
+        <ul class="list-disc pl-4 space-y-1 text-slate-300">
           <li>調整結局圖鑑顯示內容。</li>
           <li>優化新舊系統之間切換操作。</li>
           <li>修正版本號顯示。</li>
@@ -2129,6 +2149,22 @@
       if (overlay) { overlay.classList.remove('hidden'); overlay.scrollTop = 0; const rb = document.getElementById('endingResetBtn'); if (rb) rb.focus(); }
     }
 
+    function replayEnding(id) {
+      const def = ENDING_DEFS[id];
+      if (!def || !(state.unlockedEndings || []).includes(id)) return;
+      closeGalleryOverlay();
+      const baseFour = ['balanced', 'compliance', 'bad', 'crash'];
+      const unlockedBaseCount = baseFour.filter((key) => state.unlockedEndings.includes(key)).length;
+      document.getElementById('endingTag').textContent = id === 'true' ? 'TRUE ENDING' : `ENDING // ${String(id).toUpperCase()}`;
+      document.getElementById('endingTitle').textContent = def.title;
+      document.getElementById('endingDesc').textContent = def.desc;
+      document.getElementById('endingCompliance').textContent = `${state.complianceRate}%`;
+      document.getElementById('endingCount').textContent = id === 'true' ? `${unlockedBaseCount}/4 + TRUE` : `${unlockedBaseCount}/4`;
+      document.getElementById('endingIdentity').textContent = getCurrentIdentityLabel();
+      const overlay = document.getElementById('endingOverlay');
+      overlay.classList.remove('hidden'); overlay.scrollTop = 0;
+    }
+
     function closeEndingOverlay() {
       playClick();
       const overlay = document.getElementById('endingOverlay');
@@ -2155,7 +2191,7 @@
           const def = ENDING_DEFS[id];
           const isUnlocked = unlocked.includes(id);
           return `
-            <div class="h-36 rounded-xl border p-3.5 flex flex-col justify-between ${
+            <${isUnlocked?'button type="button" onclick="replayEnding(\''+id+'\')"':'div'} class="h-36 rounded-xl border p-3.5 flex flex-col justify-between text-left ${
               isUnlocked
                 ? 'border-emerald-500/60 bg-emerald-950/25 text-slate-100'
                 : 'border-slate-800 bg-slate-950/80 text-slate-500'
@@ -2169,12 +2205,16 @@
               <div>
                 <div class="text-sm font-bold ${isUnlocked ? 'text-white' : 'text-slate-400'}">${isUnlocked ? escapeHtml(def.title) : '？？？'}</div>
                 <div class="text-[11px] leading-snug mt-1 ${isUnlocked ? 'text-slate-300' : 'text-slate-500'}">
-                  ${isUnlocked ? escapeHtml(def.desc) : '尚未收集此結局。'}
+                  ${isUnlocked ? escapeHtml(def.desc)+' 撳入去重睇。' : '尚未收集此結局。'}
                 </div>
               </div>
-            </div>
+            </${isUnlocked?'button':'div'}>
           `;
-        }).join('');
+        }).join('') + (unlocked.includes('true') ? `
+            <button type="button" onclick="replayEnding('true')" class="h-36 rounded-xl border p-3.5 flex flex-col justify-between text-left border-amber-400/70 bg-amber-950/30 text-slate-100 sm:col-span-2">
+              <div class="flex items-center justify-between gap-2"><span class="text-[10px] uppercase tracking-wider font-semibold">TRUE ENDING</span><span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-amber-400/20 text-amber-200 border border-amber-400/50">已解鎖</span></div>
+              <div><div class="text-sm font-bold text-white">${escapeHtml(ENDING_DEFS.true.title)}</div><div class="text-[11px] leading-snug mt-1 text-slate-300">${escapeHtml(ENDING_DEFS.true.desc)} 撳入去重睇。</div></div>
+            </button>` : '');
       }
 
       if (trueBanner) {
@@ -4267,5 +4307,6 @@
     state.authTarget = 'new';
     render();
   </script>
-<script data-goatcounter="https://ngkee-archive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body>
+<script data-goatcounter="https://ngkee-archive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><!-- nk-20270102-2115-a2f7 -->
+</body>
 </html>
